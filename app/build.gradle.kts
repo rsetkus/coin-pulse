@@ -1,3 +1,5 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -28,16 +30,16 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
     buildFeatures {
         compose = true
     }
 }
 
 kotlin {
-    compilerOptions.freeCompilerArgs.add("-Xcontext-parameters")
+    compilerOptions {
+        freeCompilerArgs.addAll("-Xcontext-parameters", "-Xexplicit-backing-fields")
+        jvmTarget = JvmTarget.JVM_11
+    }
 }
 
 dependencies {
@@ -56,11 +58,13 @@ dependencies {
     implementation(libs.ktor.client.core)
     implementation(libs.ktor.client.cio)
     implementation(libs.ktor.client.contentNegotiation)
+    implementation(libs.ktor.websokets)
     implementation(libs.ktor.serialization.json)
 
     implementation(libs.arrow.core)
     implementation(libs.arrow.fx.coroutines)
     implementation(libs.arrow.suspendApp)
+    implementation("io.ktor:ktor-client-logging:3.3.3")
 
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.turbine)

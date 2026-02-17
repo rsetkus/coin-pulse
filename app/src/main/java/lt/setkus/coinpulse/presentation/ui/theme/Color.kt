@@ -1,4 +1,4 @@
-package lt.setkus.coinpulse.ui.theme
+package lt.setkus.coinpulse.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

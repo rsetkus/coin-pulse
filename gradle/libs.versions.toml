@@ -1,6 +1,6 @@
 [versions]
-agp = "8.12.0"
-kotlin = "2.2.21"
+agp = "8.12.3"
+kotlin = "2.3.10"
 coreKtx = "1.10.1"
 detekt = "1.23.8"
 kotlinx-coroutines = "1.10.2"
@@ -25,6 +25,7 @@ ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
 ktor-client-cio = { module = "io.ktor:ktor-client-cio", version.ref = "ktor" }
 ktor-client-contentNegotiation = { module = "io.ktor:ktor-client-content-negotiation", version.ref = "ktor" }
 ktor-serialization-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
+ktor-websokets = { module = "io.ktor:ktor-client-websockets", version.ref = "ktor"}
 arrow-core = { module = "io.arrow-kt:arrow-core", version.ref = "arrow" }
 arrow-fx-coroutines = { module = "io.arrow-kt:arrow-fx-coroutines", version.ref = "arrow" }
 arrow-suspendApp = { module = "io.arrow-kt:suspendapp", version.ref = "arrow" }
